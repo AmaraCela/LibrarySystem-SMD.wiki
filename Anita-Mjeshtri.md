@@ -7,7 +7,7 @@
 * Determining, in a clear and understandable way, the scope of our project and, consequently, helping my team mates and I to establish a clear direction for our team work, as well as ensuring that everyone was aligned around a shared understanding of what we were trying to accomplish.
 * Explaining our main purpose as software engineers and making sure to create a well-organized plan to establish our goals.
 
-  Also, _**I was responsible for defining the functional requirements of our project **_(the second part-27 functional requirements-starting from 26 until 52), which involved identifying and noting down the technical features and the capabilities that _Epoka Library System_ must have in order to meet and satisfy the needs of our users.
+  Also, _**I was responsible for defining the functional requirements of our project**_(the second part-27 functional requirements-starting from 26 until 52), which involved identifying and noting down the technical features and the capabilities that _Epoka Library System_ must have in order to meet and satisfy the needs of our users.
 
   After being done with my tasks, I requested feedback from my fellow team members to ensure that we were working on the same line and that my work was aligned with our shared project goals.
 
