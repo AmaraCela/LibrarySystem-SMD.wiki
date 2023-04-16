@@ -12,3 +12,23 @@
   After being done with my tasks, I requested feedback from my fellow team members to ensure that we were working on the same line and that my work was aligned with our shared project goals.
 
   I also provided support to my team members by reviewing their work and offering feedback to help ensure that their work was meeting the necessary standard. This process included offering improvement suggestions regarding non-functional requirements and the product description. In this way, I believe that I was able to contribute to the success of the completed work this week.
+
+***
+
+# Week 3
+  During this week, I have been working on creating **_BPMN schemas_** for the Electronic Library System of our university. The first task I undertook was to determine the processes that required BPMN schemas and then I proceeded my work to complete those schemas.
+
+  **The processes I did are the following:**
+* signup/register-> This process enables new users to sign up and create an account on the library system (Except librarians who are registered from administrator).
+* login -> I have clearly demonstrated the process of allowing users to log in to their accounts.
+* addLibrarian -> The process that allows the administrator to add new Librarians to the system.
+* deleteLibrarian -> The process that allows the administrator to discharge/remove the Librarian from the system.
+* addBookAdm -> The process that allows the administrator to add new books in the system.
+* deleteBook -> The process that allows the administrator to delete books from the system.
+* updateBook -> This process enables administrators to update book information.
+* orderBook -> I have showed in BPMN how users are allowed to borrow books from the library with a deadline of two weeks of returning it.
+* returnBook -> Shows the process of returning the book by the user and what happens if the book is not returned at all.
+* addToFavorites -> This process enables users to add books they are interested in to their favorites list.
+* statistics -> This process generates statistical reports on the library system's usage, specifically the most borrowed books(top ten) by users.
+
+  _Overall, I am pleased with the progress made this week and look forward to continuing the project._
