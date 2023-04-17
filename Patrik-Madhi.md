@@ -1,1 +1,2 @@
+# Week 2
 After the group meeting, I was tasked with handling Organizational, External and Domain Requirements, which all had their respectable subtopics. After researching and understanding what I had to deal with, I was able to be as technically accurate as possible while working on my tasks and focused on maintaining an effective and professional way of writing. In the end, we reviewed my work together and decided it was correctly done.
