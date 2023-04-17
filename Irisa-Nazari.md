@@ -6,3 +6,17 @@ I paid special attention to the tone of the description, making sure it accurate
 Throughout the process, I collaborated closely with my team to ensure that my work was accurate and aligned with our goals. I incorporated feedback and suggestions to ensure that the final product was polished and effective.
 
 Overall, I am proud of the work that I accomplished this week and  I am confident that the product description will help drive interest and engagement in out project. 
+
+# Week 3 
+
+My task for this week was to create the Entity Relationship Diagram and Relation Schema. Therefore, I started gathering information about the project's requirements and data entities. I understood even more the purpose of our project, stakeholders involved and the data that will be used and manipulated within the project. 
+
+Next, I began identifying the entities and their relationships. I did this through brainstorming, reviewing project documents, and talking with my team.
+
+Once I identified the entities and their relationships, I created an entity relationship diagram (ERD) that visually represents the relationships between the entities. 
+
+From the ERD, I then created a relation schema that defines the tables, columns, data types, and relationships for the database. 
+
+However it's important to review and refine the ERD and relation schema as needed, as the project progresses and new requirements arise.
+
+Overall, the process of creating an ERD and relation schema was time-consuming and required attention to detail, but it is critical for ensuring that the project's data is organized and structured in a way that supports the project's goals.
