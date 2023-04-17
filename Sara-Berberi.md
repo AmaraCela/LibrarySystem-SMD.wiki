@@ -1,0 +1,35 @@
+# Week 2
+**Task: Write the User Interface requirements, Dependability, and Availability requirements**
+
+For the second week, I composed the User Interface, Dependability, and Availability Requirements. For the UI Requirements, I carefully read the functional requirements written by Anita and Amara, so our work could be synchronized. I also thought as a Student and used my imagination to think and form a model of requirements in my own mind, as to how I would want a real Library System to be. 
+
+Furthermore, I divided the **UI** of our System into five main components: 
+*   Registration Interface
+*   Home page interface (books)
+*   Student Interface
+*   Librarian interface
+*   Administrator interface
+ 
+The Registration Interface allows students to create accounts by entering personal information and a password, while the Log-In process permits all users to access their accounts by entering their email and password. The Home Page Interface displays books in a user-friendly manner with different search and display options, while the Student Interface offers additional features such as the ability to reserve or favorite books. The Librarian Interface allows librarians to manage book records and borrowers, while the Administrator Interface enables the manual registration of librarians and the management of book records.
+
+Compared to the UI Requirements, the Dependability and Availability rubrics took less time to complete. In terms of **Dependability**, I made sure to mention that our system's functionalities depend mainly on Epoka's EIS System and a Database. As for the **Availability** of our System, I ensured to bring up that our System is available only if the device has internet access, at any geographical location, and at any time, except that some of the functionalities may vary in holidays based on Epoka's Official Calendar. 
+
+# Week 3
+**Task: Design the Activity diagrams for the Library System**
+
+My first step in working on this task was to think of different scenarios and functionalities that could be presented in activity diagrams. The Activity diagrams suited me because I dealt with the UI Requirements before, and those helped me to form the needed scenarios quite easily. 
+I came up with 12 different scenarios based on the main functionalities of the system, that generated 12 Activity Diagrams:
+
+1.	Students can log in
+2.	Students can sign Up 
+3.	Students can search a book by typing, filter books by attributes, and see the books in the list or grid form
+4.	Students can search and view a book by scrolling
+5.	Students can order books 
+6.	Students can view and edit their personal information 
+7.	The process of sending bug reports and feedback - Students can send reports, librarians and administrators manage it
+8.	The administrator can add a new Book
+9.	The Administrator can edit and delete an existing book 
+10.	The Administrator can manually register a Librarian
+11.	The Librarian can manage book returns after a Student submits a book
+12.	The Librarian can view and edit personal information
+
