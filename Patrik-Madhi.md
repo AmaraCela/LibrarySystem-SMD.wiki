@@ -3,5 +3,5 @@ After the group meeting, I was tasked with handling Organizational, External and
 
 # Week 3
 
-After finishing all week 2 tasks, the group held a meeting again and decided to task me with handling the state diagrams. After researching and understanding the logic and the syntax of the state diagrams, I worked on them carefully to be correct in conformity with the requirements, and tried making them as visually appealing and and easy on the eyes as possible. After a few small changes, I finished my work and sent them to the group for a review. We decided they were valid.
+After finishing all week 2 tasks, the group held a meeting again and decided to task me with handling the State Diagrams. After researching and understanding the logic and the syntax of the state diagrams, I worked on them carefully to be correct in conformity with the requirements, and tried making them as visually appealing and and easy on the eyes as possible. After a few small changes, I finished my work and sent them to the group for a review. We decided they were valid.
 
