@@ -18,18 +18,18 @@ Compared to the UI Requirements, the Dependability and Availability rubrics took
 **Task: Design the Activity diagrams for the Library System**
 
 My first step in working on this task was to think of different scenarios and functionalities that could be presented in activity diagrams. The Activity diagrams suited me because I dealt with the UI Requirements before, and those helped me to form the needed scenarios quite easily. 
-I came up with 12 different scenarios based on the main functionalities of the system, that generated 12 Activity Diagrams:
+I came up with 12 different scenarios based on the main functionalities of the system, which generated 12 Activity Diagrams:
 
 1.	Students can log in
 2.	Students can sign Up 
 3.	Students can search a book by typing, filter books by attributes, and see the books in the list or grid form
-4.	Students can search and view a book by scrolling
+4.	Students can search and view a book by scrolling, add books to their favorites, save books
 5.	Students can order books 
-6.	Students can view and edit their personal information 
-7.	The process of sending bug reports and feedback - Students can send reports, librarians and administrators manage it
+6.	Students can view and edit their personal information, their list of saved books, and favorites 
+7.	The process of sending bug reports and feedback - Students can send reports, and librarians and administrators manage it
 8.	The administrator can add a new Book
 9.	The Administrator can edit and delete an existing book 
 10.	The Administrator can manually register a Librarian
-11.	The Librarian can manage book returns after a Student submits a book
-12.	The Librarian can view and edit personal information
+11.	The Librarian can manage book returns after a Student submits a book, the librarian can also view the borrowers' list
+12.	The Librarian can view and edit personal information 
 
