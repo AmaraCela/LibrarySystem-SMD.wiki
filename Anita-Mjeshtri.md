@@ -32,3 +32,12 @@
 * statistics -> This process generates statistical reports on the library system's usage, specifically the most borrowed books(top ten) by users.
 
   _Overall, I am pleased with the progress made this week and look forward to continuing the project._
+
+***
+
+# Week 4
+During the current week, our team has engaged in various productive activities aimed at ensuring the successful completion and delivery of our project. Notably, we have conducted throughout work revisions regarding the work finished in the previous weeks, which include developing comprehensive diagrams and establishing clear functional and non-functional requirements.
+
+As a team member, I have been actively involved in providing valuable suggestions and offering insightful advice to my fellow team mates as necessary. Through my contributions, I have sought to promote collaboration, facilitate effective communication and enhance the overall quality of our work.
+
+_Looking forward, I remain committed to working closely with my team mates to achieve our shared objectives, and hopefully, deliver a very successful outcome._
