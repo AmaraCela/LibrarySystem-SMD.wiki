@@ -23,6 +23,17 @@ Then, the job division for the upcoming week was discussed. In the end of this d
 * Patrik Madhi is assigned the state diagrams.
 * Sara Berberi is assigned the activity diagrams.
 
+# Week 4(09/05/2023)
+The weekly meeting consisted of:
 
+* [Review of past work](#review-of-the-past-work)
+* [Discussing potential improvements](#potential-improvements)
 
+### Review of the past work
+After carefully viewing the work of each-other, we gathered to discuss the extent to which our work conformed to the previously-set specifications. For this part, the diagrams designed by each member were re-checked and suggestions were made on how to improve them.
+
+### Potential improvements
+* It was settled that to better represent the features of the Web App, the activity diagrams had to be separated into several individual diagrams. This was assigned to Sara, who was responsible for designing them. 
+* Inconsistencies on the naming of the Favourites table in the ERD and RS with the naming of that table in the data flow diagram were detected and set to be corrected by Irisa. 
+* It was settled that the state diagrams need to be separated into different diagrams to better represent the state of each interface. This was assigned to Patrik. 
 
