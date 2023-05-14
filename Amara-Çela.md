@@ -22,4 +22,8 @@ During the third week, my work consisted on fully designing the data flow diagra
 * Design DFD Level 2, diagram 3 in which the data flow for the processes of viewing and updating personal information of the users is represented: 
 1. View profile: the data is retrieved from the respective database tables: student, librarian and administrator, and displayed in the profile page.
 2. Modify information for students and administrator: the data is updated in the corresponding tables of the database. 
-3. Modify information for librarians: librarians enter the new information and the request is sent to the administrator. With the administrator`s approval the updated information is entered in the "Librarians" table. 
+3. Modify information for librarians: librarians enter the new information and the request is sent to the administrator. With the administrator`s approval the updated information is entered in the "Librarians" table.
+
+# Week 4
+
+As the team leader, I have been responsible for keeping track of all the work done with the diagrams, as well as checking the overall consistency of them with the specifications. During this week, I have been closely supervising the relation between the diagrams and the requirements, by suggesting improvements when reasonable. The inconsistency between the naming of the Favourites table in the ERD and RS, and the naming of it in the data flow diagram was solved by editing the names on the former. 
