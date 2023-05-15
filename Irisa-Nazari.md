@@ -20,3 +20,9 @@ From the ERD, I then created a relation schema that defines the tables, columns,
 However it's important to review and refine the ERD and relation schema as needed, as the project progresses and new requirements arise.
 
 Overall, the process of creating an ERD and relation schema was time-consuming and required attention to detail, but it is critical for ensuring that the project's data is organized and structured in a way that supports the project's goals.
+
+# Week 4
+
+This week, I took some time to review my past work, and during this process, I noticed some inconsistencies related to the naming of the Favourites table. These inconsistencies were observed between the (ERD) and the (RS) diagrams.
+To address this issue, I have taken the necessary steps to correct these inconsistencies. 
+It is crucial to maintain a coherent and organized documentation system, especially when it comes to crucial elements such as table naming. 
