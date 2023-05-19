@@ -37,3 +37,18 @@ After carefully viewing the work of each-other, we gathered to discuss the exten
 * Inconsistencies on the naming of the Favourites table in the ERD and RS with the naming of that table in the data flow diagram were detected and set to be corrected by Irisa. 
 * It was settled that the state diagrams need to be separated into different diagrams to better represent the state of each interface. This was assigned to Patrik. 
 
+# Week 5 (16/05/2023)
+During this week our work consisted of: 
+* [The week's duties](#weeks-duties)
+* [Assignment of work](#assignment-of-work)
+
+### Week's duties
+This phase of our work was focused on a closer approach to the actual implementation of the Web Application, the designing of which has to be done through the class diagrams, sequence diagrams and the communication (collaboration) diagrams.
+
+### Assignment of work
+Keeping in mind the complexity of the diagrams, out team was divided in groups of two, each group being mainly responsible for one of the diagrams mentioned above. 
+* Amara and Anita were assigned the class diagrams.
+* John and Sara were assigned the sequence diagrams.
+* Patrik and Irisa were assigned the communication (collaboration) diagrams. 
+
+Other than these main responsibilities, our communication was persistent and necessary for the coordination of our work. 
