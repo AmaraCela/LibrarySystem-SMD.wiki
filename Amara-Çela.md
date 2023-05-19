@@ -31,7 +31,7 @@ As the team leader, I have been responsible for keeping track of all the work do
 # Week 5
 
 During this week, my task was to collaborate with Anita in the designing of the class diagrams. The process was very challenging because it is crucial in the actual implementation of code, that can easily be achieved if the class diagrams are created correctly. A fundamental part of the process was also keeping in mind the design patterns, which play a major role in the security of the application, as well as to how easily and well the code can adapt to changes. The product of our work is quite satisfactory, and for my part I have : 
-* Contributed in formulating the main concept which would correctly implement the previously set requirements. 
-* Worked on the implementation of several interfaces, including: Person, Staff, Notification, Query, LibraryItem. 
-* Worked on following several design patterns, including : Singleton, Builder. 
-* Worked on the creation of classes implementing the above - mentioned interfaces, including: all query classes, Administrator, Librarian, Student, Order, CreateOrder, Feedback, Database, Book, Magazine. 
+* Contributed on formulating the main concept which would correctly implement the previously set requirements. 
+* Contributed on the implementation of several interfaces, including: Person, Staff, Notification, Query, LibraryItem. 
+* Contributed on following several design patterns, including : Singleton, Builder. 
+* Contributed on the creation of classes implementing the above - mentioned interfaces, including: all query classes, Administrator, Librarian, Student, Order, CreateOrder, Feedback, Database, Book, Magazine. 
