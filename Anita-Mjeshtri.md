@@ -41,3 +41,14 @@ During the current week, our team has engaged in various productive activities a
 As a team member, I have been actively involved in providing valuable suggestions and offering insightful advice to my fellow team mates as necessary. Through my contributions, I have sought to promote collaboration, facilitate effective communication and enhance the overall quality of our work.
 
 _Looking forward, I remain committed to working closely with my team mates to achieve our shared objectives, and hopefully, deliver a very successful outcome._
+
+***
+
+# Week 5
+The main objectives of this week were centered around diagram creation, our group intensively worked on their completion.
+
+Specifically, Amara and I took responsibility of the class diagram as well as the design patterns implemented for our project. We managed to successfully represent an extensive class diagram that accurately represents the structure and the relationship within our project.
+
+Recognizing the importance of design patterns in our project's implementation, we took the initiative to incorporate relative design patterns in our structure, such as Singleton, Builder, Factor, Open/Closed etc. By applying these patterns we enhanced the project responsibility, maintainability and overall design quality. Each design pattern is also demonstrated with a respective partial code from the general use case of our project.
+
+To sum up, I strongly believe that our contribution, along with exemplary demonstration, have been instrumental in advancing our project's development.
