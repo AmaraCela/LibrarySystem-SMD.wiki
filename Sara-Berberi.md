@@ -41,11 +41,12 @@ Finally Ms. Julia reviewed my work again and the diagrams were correct, so my wo
 
 
 # Week 5
-**Task: Sequence Diagrams **
+**Task: Sequence Diagrams**
+
 My task was to create the sequence diagrams in collaboration with John Nase. We decided that our project should have 10 different scenarios for our library system, expressed in sequence diagrams. We divided the work in 2 parts, where my part was to implement the following diagrams: 
 
-Sequence Diagram for Book Ordering
-Sequence Diagram for Book Return Process
-Sequence Diagram for Adding a New Book to favorites
-Sequence Diagram for Adding a New Book
-Sequence Diagram for Editing , Deleting a Book.
+* Sequence Diagram for Book Ordering
+* Sequence Diagram for Book Return Process
+* Sequence Diagram for Adding a New Book to favorites
+* Sequence Diagram for Adding a New Book
+* Sequence Diagram for Editing , Deleting a Book.
