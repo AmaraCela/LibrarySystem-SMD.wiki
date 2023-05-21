@@ -23,6 +23,10 @@ Overall, the process of creating an ERD and relation schema was time-consuming a
 
 # Week 4
 
-This week, I took some time to review my past work, and during this process, I noticed some inconsistencies related to the naming of the Favourites table. These inconsistencies were observed between the (ERD) and the (RS) diagrams.
+This week, I took some time to review my past work, and during this process, I noticed some inconsistencies related to the naming of the Favorites table. These inconsistencies were observed between the (ERD) and the (RS) diagrams.
 To address this issue, I have taken the necessary steps to correct these inconsistencies. 
 It is crucial to maintain a coherent and organized documentation system, especially when it comes to crucial elements such as table naming. 
+
+# Week 5 
+
+This week, I was assigned to work on collaboration diagrams for the project. My work was divided in half with another member of the group, Patrik Madhi. I understood the interactions exchanged between components, for this the sequence diagrams helped a lot. I created a visual representation using draw.io, to illustrate the identified interactions. I did review the collaboration diagram for accuracy and clarity, but I'm also waiting for the teacher's feedback. 
