@@ -52,3 +52,16 @@ Specifically, Amara and I took responsibility of the class diagram as well as th
 Recognizing the importance of design patterns in our project's implementation, we took the initiative to incorporate relative design patterns in our structure, such as Singleton, Builder, Factor, Open/Closed etc. By applying these patterns we enhanced the project responsibility, maintainability and overall design quality. Each design pattern is also demonstrated with a respective partial code from the general use case of our project.
 
 To sum up, I strongly believe that our contribution, along with exemplary demonstration, have been instrumental in advancing our project's development.
+
+***
+
+# Week 6
+During this week, after our weekly meeting with Ms.Julia, we decided to review our work on diagrams.
+
+Knowing the deep importance of their creation process, after successfully detecting the problems related to the communication process between diagrams and their relation to each other, I carefully examined and did my best to improve the quality of our work. Specifically, one of the problems on which my teammate and I worked during this week was the inconsistency between class diagram and sequence ones, which consequently affected the collaboration diagrams as well, which are closely related to the sequence diagrams. Amara and I made sure to review once more the class diagram and communicated with our other team members for any incoherence we were able to find with sequence diagrams and collaboration one. We noticed several methods of class diagrams that were not involved in sequence ones and notified our fellow team mates, and also received feedback for possible suggestions for improvement related to our work.
+
+To sum up, some of the changes we made are the following:
+* Updating our database implementation while making sure that every query belonged to a specific method that belongs to a specific class.
+* Updating method's names in accordance to the sequence diagrams.
+* Removing any duplicate implementation of abstract methods of interfaces.
+* Specifying the functionality of each class in diagram, either entity, controller or boundary.
