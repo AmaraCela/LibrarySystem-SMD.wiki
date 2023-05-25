@@ -14,4 +14,8 @@ In week 4, we were tasked with changing and correcting any mistakes on our diagr
 
 This week, I along with Irisa Nazari, who was an amazing workmate, was assigned to work with Collaboration/Communication Diagrams. After understanding what we had to deal with, we split the work equally. While working on them, we had intermittent but fruitful communication which helped us both. In the end, I delivered the work on time, and after reviewing everything seemed technically correct. 
 
+# Week 6
+
+In week 6, we were advised to do some necessary changes to all of our diagrams. I personally dealt with my part of the collaboration diagrams, in which I needed to remove the database as an object and replace it with the right entity in that case. This brought other changes that needed to be made, specifically responses. After reviewing them all as a group, the new diagrams looked correct.
+
 
