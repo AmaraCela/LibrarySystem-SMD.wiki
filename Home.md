@@ -52,3 +52,22 @@ Keeping in mind the complexity of the diagrams, out team was divided in groups o
 * Patrik and Irisa were assigned the communication (collaboration) diagrams. 
 
 Other than these main responsibilities, our communication was persistent and necessary for the coordination of our work. 
+
+# Week 6(24/05/2023)
+During this week we dealt with the second part of designing the class, sequence and collaboration (communication) diagrams, which consisted of their revision and the improvement of inconsistencies. As expected, the tight dependency between these diagrams creates ground for detecting missing pieces both in methods and the data fields that are used. The actual work we did was: 
+
+* [Regarding class diagrams](#class-diagrams)
+* [Regarding sequence diagrams](#sequence-diagrams)
+* [Regarding collaboration diagrams](#collaboration-diagrams)
+ 
+### Class diagrams 
+* We had to separate some of the functions that are performed in the database, into the methods of actual classes.
+* We had to remove duplicate writing of the methods of interfaces that are implemented in subclasses. 
+
+### Sequence diagrams
+* We had to remove the database representation in the sequence diagram.
+* We had to remove user input action from the sequence diagrams. 
+
+### Collaboration diagrams
+* The changes in the sequence diagrams had to be reflected in the collaboration diagrams. 
+
