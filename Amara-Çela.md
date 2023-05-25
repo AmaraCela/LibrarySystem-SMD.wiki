@@ -41,6 +41,6 @@ During this week, my task was to collaborate with Anita in the designing of the 
 My duty for this week was a follow - up of the work I have previously done regarding the class diagrams. After all the other diagrams were finished (the sequence and the collaboration ones), it was brought to our attention that several minor changes had to be done. Therefore the improvements Anita and I made were: 
 
 * Removing the duplicate implementation of abstract methods of interfaces to the subclasses that extend form them, which we had done so just to signify their implementation. 
-* Adding some methods to the classes that represent entities, which then call queries that perform the accurate action on the database. 
+* Adding some methods to the classes that represent entities, which then call queries that perform the accurate action on the database. Previously our idea had been that the queries are executed on detection of particular user input.
 
 Overall, our work seems to have gone some steps closer to the actual implementation of code, by also keeping in mind the design patterns. 
