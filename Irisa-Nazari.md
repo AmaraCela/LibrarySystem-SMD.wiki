@@ -30,3 +30,7 @@ It is crucial to maintain a coherent and organized documentation system, especia
 # Week 5 
 
 This week, I was assigned to work on collaboration diagrams for the project. My work was divided in half with another member of the group, Patrik Madhi, who as a matter of fact was a great understanding partner. I understood the interactions exchanged between components, for this the sequence diagrams helped a lot. I created a visual representation using draw.io, to illustrate the identified interactions. I did review the collaboration diagram for accuracy and clarity, but I'm also waiting for the teacher's feedback. 
+
+# Week 6
+
+This week, after we got some feedback from the teacher, I was advised to do some changes to my diagrams. Since I had the communication/collaboration diagrams, any changes in sequence diagrams I had to reflect it on my diagrams. Specifically removing the database as an object and replace it with the specific entity of the case. Then I had to make some other changes in the responses section. After getting the groups approval, I was done with it.
