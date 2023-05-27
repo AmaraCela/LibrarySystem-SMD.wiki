@@ -50,3 +50,16 @@ My task was to create the sequence diagrams in collaboration with John Nase. We 
 * Sequence Diagram for Adding a New Book to favorites
 * Sequence Diagram for Adding a New Book
 * Sequence Diagram for Editing , Deleting a Book.
+
+# Week 6
+**Task: Sequence Diagrams improvements**
+
+This week our team had to revise the previous diagrams. Since every diagram type is aligned and dependent on one another's, we all reviewed our work and did changes where it was needed. On the fifth week, I dealt with sequence diagrams in collaboration with John, however Ms. Julia suggested us some changes, which were:
+
+1. Removing the big database entity as a whole and instead using other entities like Book, Person or Order respectively based on each scenario, since it's more thoughtful and correct to represent in a diagram that the User actions are interacting with specific entities rather than the whole database.
+
+2. Removing user action sentences like: "Click this" , "do that" but using functions from the class diagrams to model the action instead. This change also caused Anita and Amara to make some additions in the Class Diagram since some methods were not associated. 
+
+! NOTE: - In my diagrams I removed every user action sentences like the ones mentioned before, except for the diagram which models the "Student returns book" scenario, since there cannot be a method for the return action because the student can only return the book near the library at campus. 
+
+3. Lastly we were also reminded to be cautious about our sequence diagrams being aligned and coherent with the other diagrams to prevent redundancy. 
