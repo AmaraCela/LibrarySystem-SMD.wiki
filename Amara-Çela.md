@@ -44,3 +44,11 @@ My duty for this week was a follow - up of the work I have previously done regar
 * Adding some methods to the classes that represent entities, which then call queries that perform the accurate action on the database. Previously our idea had been that the queries are executed on detection of particular user input.
 
 Overall, our work seems to have gone some steps closer to the actual implementation of code, by also keeping in mind the design patterns. 
+
+# Week 7
+During this week, because of it being the final one and because I have the role of the team leader, I had several tasks: 
+
+* One of my tasks was to finalize the usage of the design patterns on the class diagram that Anita and I have been working on during the past two weeks. Other than defining the design patterns, I also contributed to illustrating the principles of OOP as they are found in our project, with concrete cases.
+
+* Also, I was responsible for writing the extended use cases for the following: 
+
