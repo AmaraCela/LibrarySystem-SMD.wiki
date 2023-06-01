@@ -50,5 +50,7 @@ During this week, because of it being the final one and because I have the role 
 
 * One of my tasks was to finalize the usage of the design patterns on the class diagram that Anita and I have been working on during the past two weeks. Other than defining the design patterns, I also contributed to illustrating the principles of OOP as they are found in our project, with concrete cases.
 
-* Also, I was responsible for writing the extended use cases for the following: 
+* Also, I was responsible for writing the extended use cases for the following: student log in, student order item, student save item, student search item, send feedback, student view profile, student edit profile. 
+
+* As team leader, I have been responsible for rechecking previous work, looking for inconsistencies or cases in which better qualifications would be needed. I finalized the entire documentation in the required format, adding the work done by us during the previous weeks.  
 
