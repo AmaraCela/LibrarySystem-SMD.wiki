@@ -34,3 +34,9 @@ This week, I was assigned to work on collaboration diagrams for the project. My 
 # Week 6
 
 This week, after we got some feedback from the teacher, I was advised to do some changes to my diagrams. Since I had the communication/collaboration diagrams, any changes in sequence diagrams I had to reflect it on my diagrams. Specifically removing the database as an object and replace it with the specific entity of the case. Then I had to make some other changes in the responses section. After getting the groups approval, I was done with it.
+
+# Week 7
+
+This week, I found myself making adjustments to the collaboration diagrams once again due to some minor changes in the sequence diagrams. 
+
+Then we decided to do the extended use cases. Specifically, I had to incorporate the following actions: registering the librarian in the system, confirming librarian requests, viewing statistics, viewing profiles, editing profiles, deleting profiles, receiving feedback, logging out as an administrator. It required careful consideration to ensure that all the necessary interactions were accurately represented in the diagrams.
