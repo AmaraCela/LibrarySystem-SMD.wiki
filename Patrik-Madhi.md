@@ -18,4 +18,7 @@ This week, I along with Irisa Nazari, who was an amazing workmate, was assigned 
 
 In week 6, we were advised to do some necessary changes to all of our diagrams. I personally dealt with my part of the collaboration diagrams, in which I needed to remove the database as an object and replace it with the right entity in that case. This brought other changes that needed to be made, specifically responses. After reviewing them all as a group, the new diagrams looked correct.
 
+# Week 7
+
+This week, I first dealt with the final changes in my part of the collaboration diagrams. The front-end logic needed to be removed and the final revisions were made. Finally, I had to create a part of the extended use case diagrams, which were logical and generally fun to work with. After discussing them with the group and changing some minor details, I delivered them.
 
