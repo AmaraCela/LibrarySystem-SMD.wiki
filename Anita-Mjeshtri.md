@@ -65,3 +65,22 @@ To sum up, some of the changes we made are the following:
 * Updating method's names in accordance to the sequence diagrams.
 * Removing any duplicate implementation of abstract methods of interfaces.
 * Specifying the functionality of each class in diagram, either entity, controller or boundary.
+
+***
+
+# Week 7
+_As we approach the conclusion of our project, this last week represents the culmination of our hard work, where we dot the i's, cross the t's, and put the finishing touches on our final product._
+
+The past week leading up to the final presentation was filled with intensity as we worked on adding the finishing touches.
+
+To start with, I had to **_work on the design patterns_** that Amara and I had included on the class diagram of our project. Once again we reviewed all the design patterns used in our project, and discussed what we could add, remove or improve. Beside this, I also gave my contribution to **_demonstrating the OOP principles_** used within our work, with concrete examples and screenshots of specific classes.
+
+**_I also was responsible for creating 8 extended use cases which involve:_**
+* Librarian login
+* Librarian Edit Account
+* Librarian Deactivate Account
+* Librarian Delete Account
+* Librarian View Order
+* Librarian Cancel Order
+* Librarian Mark Order As Returned
+* Librarian Receive Notifications
