@@ -67,6 +67,7 @@ This week our team had to revise the previous diagrams. Since every diagram type
 
 # Week 7
 **Task: User Scenarios and sequence Diagrams improvements**
+
 This week my main task was to write user scenarios in collaboration with John, but I also applied some changes to the Sequence diagrams done last week due to professor Julia’s advice. 
 For the user scenarios me and John first thought of some topics that would count as important user scenarios for our system and then we split the topics in half by writing a scenario for each topic. I tried to keep them as objective and clear as possible, to prevent ambiguity and to make the scenarios seem more professional.
 
