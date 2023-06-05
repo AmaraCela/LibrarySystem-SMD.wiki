@@ -63,3 +63,11 @@ This week our team had to revise the previous diagrams. Since every diagram type
 ! NOTE: - In my diagrams I removed every user action sentences like the ones mentioned before, except for the diagram which models the "Student returns book" scenario, since there cannot be a method for the return action because the student can only return the book near the library at campus. 
 
 3. Lastly we were also reminded to be cautious about our sequence diagrams being aligned and coherent with the other diagrams to prevent redundancy. 
+
+
+# Week 7
+**Task: User Scenarios and sequence Diagrams improvements**
+This week my main task was to write user scenarios in collaboration with John, but I also applied some changes to the Sequence diagrams done last week due to professor Julia’s advice. 
+For the user scenarios me and John first thought of some topics that would count as important user scenarios for our system and then we split the topics in half by writing a scenario for each topic. I tried to keep them as objective and clear as possible, to prevent ambiguity and to make the scenarios seem more professional.
+
+For the sequence diagrams our professor suggested that there is no need for both database entity and class to be in the same diagram if they do the same thing, one is enough. We were also advised to remove the design patterns in sequences for better diagrams.
